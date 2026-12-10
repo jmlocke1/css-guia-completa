@@ -43,6 +43,11 @@ $noSubdomain = [
 		'repo' => 'git@github.com:jmlocke1/deliveryapp.git',
 		'url' => '12-deliveryapp'
 	],
+	[
+		'name' => 'podcastfm',
+		'repo' => 'git@github.com:jmlocke1/podcastfm.git',
+		'url' => '13-podcastfm'
+	],
 ];
 // Funciones
 function escribe($fichero, $texto) {

@@ -35,3 +35,8 @@ cd deliveryapp
 git pull
 cd ..
 cd ..
+cd 13-podcastfm
+cd podcastfm
+git pull
+cd ..
+cd ..
